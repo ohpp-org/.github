@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Questions and proposals
+    url: https://github.com/orgs/ohpp-org/discussions
+    about: Ask for help or discuss a proposed change with the community.
+  - name: Reporting a vulnerability privately
+    url: https://github.com/ohpp-org/.github/blob/main/SECURITY.md
+    about: Read the policy and use private reporting in the affected repository where available.
