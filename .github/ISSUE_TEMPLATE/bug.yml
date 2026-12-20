@@ -1,0 +1,28 @@
+name: Bug report
+description: Report a reproducible problem in this repository.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This report is public. Remove credentials, personal data and private payloads.
+        For suspected vulnerabilities, use **Security → Report a vulnerability** in the affected repository where available. Keep details private.
+        Take questions and proposals to [OHPP Discussions](https://github.com/orgs/ohpp-org/discussions).
+  - type: textarea
+    id: environment
+    attributes:
+      label: Affected version and environment
+      description: Include the component, version or commit and relevant runtime or platform if known.
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include the smallest example you can share using fictional data.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and actual behaviour
+      description: What did you expect, what happened and who was affected?
+    validations:
+      required: true

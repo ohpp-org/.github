@@ -4,4 +4,4 @@
 
 Please report potential security vulnerabilities privately using GitHub's private vulnerability reporting in the affected repository, where available. Open the repository's Security tab and select "Report a vulnerability".
 
-Please do not include vulnerability details in public issues or discussions.
+If the option is missing, ask a maintainer for a private reporting channel without describing the problem. Keep details out of public issues, discussions and pull requests. Remove secrets and personal data even from private examples.

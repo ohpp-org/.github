@@ -8,8 +8,10 @@ Use [OHPP Discussions](https://github.com/orgs/ohpp-org/discussions) for general
 
 ## Changes
 
-Open a pull request describing the change and its purpose, and link any related issue. Include appropriate tests and documentation, and run the relevant checks described by the repository.
+The [protocol repository](https://github.com/itsrobbie/open-human-participation-protocol) is closed to external pull requests. Discuss proposed changes in OHPP Discussions. For other projects, check the local contribution policy first.
+
+Where contributions are open, submit a pull request describing the change and its purpose, and link any related issue. Include appropriate tests and documentation, and run the relevant checks described by the repository.
 
 ## Security
 
-Please report potential security vulnerabilities privately using GitHub's private vulnerability reporting in the affected repository, where available. Open its Security tab and select "Report a vulnerability". Do not include vulnerability details in public issues or discussions.
+Follow the [security policy](SECURITY.md). Keep suspected vulnerabilities private.
