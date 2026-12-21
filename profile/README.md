@@ -12,9 +12,9 @@ You choose your provider and can answer personally or, where supported, set rule
 Each service checks a signed record of the answer and the method your provider reports.
 The service decides which methods it accepts. A signature alone cannot prove who was present.
 
-[How OHPP works](https://itsrobbie.github.io/open-human-participation-protocol/) ·
-[Read the specification](https://github.com/itsrobbie/open-human-participation-protocol/blob/main/docs/04-specification/README.md) ·
-[Explore the roadmap](https://github.com/itsrobbie/open-human-participation-protocol/blob/main/docs/roadmap.md)
+[How OHPP works](https://ohpp-org.github.io/protocol/) ·
+[Read the specification](https://github.com/ohpp-org/protocol/blob/main/docs/04-specification/README.md) ·
+[Explore the roadmap](https://github.com/ohpp-org/protocol/blob/main/docs/roadmap.md)
 
 ## Find a project
 
@@ -24,7 +24,7 @@ The service decides which methods it accepts. A signature alone cannot prove who
 
 ## Get involved
 
-The [original repository](https://github.com/itsrobbie/open-human-participation-protocol) remains the source for the specification, roadmap and conformance suite.
+The [protocol repository](https://github.com/ohpp-org/protocol) is the source for the specification, roadmap and conformance suite.
 
 - Ask a question or propose a change in [OHPP Discussions](https://github.com/orgs/ohpp-org/discussions).
 - Report bugs where issues are enabled. Read the [contribution guide](https://github.com/ohpp-org/.github/blob/main/CONTRIBUTING.md) first. The protocol repository is closed to external pull requests.

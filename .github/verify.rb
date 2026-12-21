@@ -60,8 +60,8 @@ end
 def profile(links)
   routes(links, /discussion|conversation|questions/i => DISCUSS,
                 /security|vulnerabilit|private report/i => PRIVATE,
-                /how OHPP works|public guide|OHPP guide|^guide$/i => 'https://itsrobbie.github.io/open-human-participation-protocol/',
-                /specification/i => 'https://github.com/itsrobbie/open-human-participation-protocol/blob/main/docs/04-specification/README.md')
+                /how OHPP works|public guide|OHPP guide|^guide$/i => 'https://ohpp-org.github.io/protocol/',
+                /specification/i => 'https://github.com/ohpp-org/protocol/blob/main/docs/04-specification/README.md')
 
   {'source' => ['srcset', 'dark'], 'img' => ['src', 'light']}.each do |tag, (attribute, theme)|
     elements = @text.scan(/<#{tag}\b[^>]*>/i)
